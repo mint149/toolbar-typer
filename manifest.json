@@ -1,0 +1,10 @@
+{
+  "id": "toolbar-typer",
+  "name": "Toolbar Typer",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Insert custom strings from the mobile toolbar with configurable commands",
+  "author": "hatoo",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
